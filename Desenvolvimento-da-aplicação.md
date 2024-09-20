@@ -1,5 +1,5 @@
 ## Link de demonstração da aplicação
-https://github.com/Gilson-Gomes-Da-Silva/RollSP/wiki/Descrição-das-Telas,-Funcionalidades-e-Recursos
+https://github.com/arthursreimberg/RollSp_PAM24/wiki/Demonstração-da-aplicação,-Descrição-das-Telas,-Funcionalidades-e-Recursos
 
 ## Main.Dart
 

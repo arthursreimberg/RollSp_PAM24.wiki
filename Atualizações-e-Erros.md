@@ -6,15 +6,15 @@
 
 <p> Classe Questao: <P>
 
-![image](https://github.com/user-attachments/assets/24beb259-557a-4c30-b813-c2ab706fe6b6)
+![image](https://github.com/user-attachments/assets/cc3b2065-1928-4461-865b-90f7472d148b)
 <br>
 
 <p> Classe Respostas: <p>
 
-![image](https://github.com/user-attachments/assets/eb464082-115c-4e8d-9d03-b9a1b5a5f76d)
+![image](https://github.com/user-attachments/assets/358b042b-27c9-4ed8-adbf-8affd9b2cdc4)
 <br>
 
 <p> Classe Score <p>
 
-![image](https://github.com/user-attachments/assets/78221d34-0960-4a1a-8260-bed633c49afd)
+![image](https://github.com/user-attachments/assets/cf736d13-f8ae-4107-af7d-725bfe2016a8)
 <br>
